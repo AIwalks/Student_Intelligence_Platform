@@ -1,6 +1,6 @@
 # Student Intelligence Platform
 
-> AI-powered student engagement intelligence built on **Microsoft Fabric** — Bronze/Silver/Gold lakehouse, PySpark transformations, governed AI Data Agent, and orchestrated pipeline.
+AI-powered student engagement intelligence built on **Microsoft Fabric** — Bronze/Silver/Gold lakehouse, PySpark transformations, governed AI Data Agent, and orchestrated pipeline.
 
 Companion implementation to [Colaberry_AI](https://github.com/AIwalks/Colaberry_AI), demonstrating the same **Agent-First, Deterministic-Execution** architecture on the Microsoft Fabric stack.
 
@@ -15,7 +15,7 @@ Companion implementation to [Colaberry_AI](https://github.com/AIwalks/Colaberry_
 │  Bronze                Silver               Gold        │
 │  ──────                ──────               ────        │
 │  students_raw    →     kpi_snapshot   →     experiment  │
-│  trigger_rules   →     ai_interpret         scorecard   │
+│  trigger_rules         ai_interpret         scorecard   │
 │                                                         │
 │  Raw source data       Cleaned + computed   Aggregated  │
 │  Never modified        Analysis-ready       Scorecards  │
@@ -30,22 +30,37 @@ Companion implementation to [Colaberry_AI](https://github.com/AIwalks/Colaberry_
                               ↓
                    Student_Intelligence_Agent
                    NL queries over Silver + Gold
-                   Governed: flags pending AI review
+                   Governance: flags pending AI review
 ```
+
+---
+
+## Screenshots
+
+### Lakehouse — Bronze / Silver / Gold Delta tables
+![Lakehouse tables](screenshots/01_lakehouse_tables.png)
+
+### Orchestration Pipeline — Bronze → Silver → Gold (both succeeded)
+![Pipeline run](screenshots/02_orchestration_pipeline.png)
+
+### Gold Experiment Scorecard — control vs variant_a vs variant_b
+![Gold scorecard](screenshots/04_gold_scorecard.png)
+
+### AI Data Agent — natural language queries over Silver + Gold tables
+![Data agent](screenshots/03_data_agent.png)
 
 ---
 
 ## What's Built
 
-| Component | Technology | Maps to JD |
-|---|---|---|
-| Bronze/Silver/Gold lakehouse | Microsoft Fabric OneLake + Delta | Req 1, 2 |
-| Bronze → Silver PySpark transform | Fabric Notebook | Req 4 |
-| Data quality checks | PySpark null/schema validation | Req 5 |
-| Silver → Gold scorecard aggregation | Fabric Notebook | Req 3, 6 |
-| Orchestration pipeline | Fabric Data Pipeline | Req 4 |
-| AI Data Agent | Fabric Data Agent | Req 7 |
-| Data dictionary + ADRs | `/docs` folder | Req 8 |
+| Component | Technology |
+|---|---|
+| Bronze/Silver/Gold lakehouse | Microsoft Fabric OneLake + Delta Lake |
+| Bronze → Silver transformation | PySpark notebook with data quality checks |
+| Silver → Gold scorecard | PySpark aggregation by experiment variant |
+| Orchestration pipeline | Fabric Data Pipeline with success dependency |
+| AI Data Agent | Fabric Data Agent grounded in Silver + Gold |
+| Documentation | Data dictionary, architecture decisions, agent instructions |
 
 ---
 
@@ -73,7 +88,7 @@ low       →  score ≥ 70
 Every AI interpretation lands in `silver_ai_interpretations` with `review_status = pending`.
 **No downstream automation fires until a human approves the record.**
 
-This mirrors the governed AI pattern in [Colaberry_AI](https://github.com/AIwalks/Colaberry_AI) — the Sentinel pipeline's Material Change Gate and Governance Review Queue.
+This mirrors the governed AI pattern in [Colaberry_AI](https://github.com/AIwalks/Colaberry_AI).
 
 ---
 
@@ -94,6 +109,7 @@ This mirrors the governed AI pattern in [Colaberry_AI](https://github.com/AIwalk
 │   ├── DATA_DICTIONARY.md                  # All tables, columns, metric definitions
 │   ├── FABRIC_ARCHITECTURE.md              # Architecture decision records
 │   └── AGENT_INSTRUCTIONS.md              # Data Agent system prompt + scope
+├── screenshots/                            # Live Fabric workspace screenshots
 └── architecture/
     └── diagram.md                          # Architecture diagram + layer descriptions
 ```
@@ -105,7 +121,6 @@ This mirrors the governed AI pattern in [Colaberry_AI](https://github.com/AIwalk
 - **Microsoft Fabric** — Lakehouse, Notebooks, Data Pipeline, Data Agent
 - **PySpark** — Bronze → Silver → Gold transformations
 - **Delta Lake** — ACID transactions, schema enforcement, time travel
-- **Anthropic Claude** — AI risk interpretation (via Fabric Data Agent)
 - **Python** — Seed data generation, pipeline logic
 
 ---
