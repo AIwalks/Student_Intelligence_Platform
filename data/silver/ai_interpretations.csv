@@ -1,0 +1,21 @@
+interpretation_id,student_id,risk_level,confidence,summary,recommended_action,review_status,generated_at,is_active
+6001,1001,high,0.89,"Student engagement score 36.1. Attendance 45.2%, 8 HWs behind.",Schedule mentor check-in,pending,2026-06-03T18:26:47.370435,True
+6002,1002,medium,0.77,"Student engagement score 55.2. Attendance 85.5%, 0 HWs behind.",Monitor weekly,pending,2026-06-03T18:26:47.370504,True
+6003,1003,medium,0.71,"Student engagement score 56.4. Attendance 88.4%, 4 HWs behind.",Monitor weekly,pending,2026-06-03T18:26:47.370509,True
+6004,1004,medium,0.72,"Student engagement score 57.5. Attendance 91.3%, 1 HWs behind.",Monitor weekly,pending,2026-06-03T18:26:47.370513,True
+6005,1005,medium,0.83,"Student engagement score 68.1. Attendance 76.5%, 1 HWs behind.",Monitor weekly,pending,2026-06-03T18:26:47.370517,True
+6006,1006,high,0.96,"Student engagement score 32.6. Attendance 44.0%, 4 HWs behind.",Schedule mentor check-in,approved,2026-06-03T18:26:47.370521,True
+6007,1007,high,0.84,"Student engagement score 46.3. Attendance 55.8%, 8 HWs behind.",Schedule mentor check-in,pending,2026-06-03T18:26:47.370524,True
+6008,1008,medium,0.85,"Student engagement score 57.3. Attendance 75.8%, 6 HWs behind.",Monitor weekly,approved,2026-06-03T18:26:47.370528,True
+6009,1009,high,0.69,"Student engagement score 43.1. Attendance 40.2%, 7 HWs behind.",Schedule mentor check-in,pending,2026-06-03T18:26:47.370534,True
+6010,1010,medium,0.66,"Student engagement score 57.5. Attendance 95.1%, 8 HWs behind.",Monitor weekly,pending,2026-06-03T18:26:47.370540,True
+6011,1011,medium,0.77,"Student engagement score 68.6. Attendance 89.0%, 7 HWs behind.",Monitor weekly,pending,2026-06-03T18:26:47.370545,True
+6012,1012,low,0.71,"Student engagement score 73.6. Attendance 82.8%, 3 HWs behind.",Monitor weekly,approved,2026-06-03T18:26:47.370550,True
+6013,1013,medium,0.71,"Student engagement score 54.5. Attendance 53.8%, 8 HWs behind.",Monitor weekly,pending,2026-06-03T18:26:47.370555,True
+6014,1014,medium,0.87,"Student engagement score 53.7. Attendance 47.9%, 8 HWs behind.",Monitor weekly,pending,2026-06-03T18:26:47.370560,True
+6015,1015,low,0.63,"Student engagement score 87.2. Attendance 68.0%, 6 HWs behind.",Monitor weekly,approved,2026-06-03T18:26:47.370565,True
+6016,1016,high,0.95,"Student engagement score 32.4. Attendance 51.0%, 6 HWs behind.",Schedule mentor check-in,approved,2026-06-03T18:26:47.370571,True
+6017,1017,high,0.76,"Student engagement score 48.1. Attendance 52.8%, 7 HWs behind.",Schedule mentor check-in,approved,2026-06-03T18:26:47.370599,True
+6018,1018,low,0.85,"Student engagement score 70.1. Attendance 51.4%, 2 HWs behind.",Monitor weekly,pending,2026-06-03T18:26:47.370607,True
+6019,1019,high,0.91,"Student engagement score 35.6. Attendance 44.1%, 2 HWs behind.",Schedule mentor check-in,pending,2026-06-03T18:26:47.370636,True
+6020,1020,medium,0.62,"Student engagement score 56.6. Attendance 59.0%, 8 HWs behind.",Monitor weekly,pending,2026-06-03T18:26:47.370642,True

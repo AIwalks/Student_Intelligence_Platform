@@ -1,0 +1,27 @@
+{
+  "name": "SIP_Orchestration_Pipeline",
+  "description": "Orchestrates the Bronze → Silver → Gold transformation pipeline. Bronze_to_Silver runs first. Silver_to_Gold only runs on success.",
+  "activities": [
+    {
+      "name": "Bronze_to_Silver",
+      "type": "TridentNotebook",
+      "notebook": "02_Bronze_to_Silver_Transform",
+      "workspace": "Student_Intelligence_Platform",
+      "description": "Reads bronze_students_raw, runs DQ checks, computes engagement_score + risk_level, writes silver_student_kpi_snapshot"
+    },
+    {
+      "name": "Silver_to_Gold",
+      "type": "TridentNotebook",
+      "notebook": "03_Silver_to_Gold_Scorecard",
+      "workspace": "Student_Intelligence_Platform",
+      "description": "Reads silver_student_kpi_snapshot, aggregates by experiment variant, writes gold_experiment_scorecard",
+      "dependsOn": [
+        {
+          "activity": "Bronze_to_Silver",
+          "dependencyConditions": ["Succeeded"]
+        }
+      ]
+    }
+  ],
+  "schedule": "Daily at 06:00 UTC"
+}

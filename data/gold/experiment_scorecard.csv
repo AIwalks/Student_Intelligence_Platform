@@ -1,0 +1,4 @@
+experiment_id,variant,sample_size,avg_engagement_score,avg_attendance_pct,avg_hw_score,critical_risk_count,high_risk_count,scorecard_date
+EXP_2024_Q2_ENGAGEMENT,control,15,51.65,57.86,74.54,0,7,2026-06-03
+EXP_2024_Q2_ENGAGEMENT,variant_a,15,52.97,61.45,73.58,0,7,2026-06-03
+EXP_2024_Q2_ENGAGEMENT,variant_b,15,55.57,62.93,77.25,0,6,2026-06-03

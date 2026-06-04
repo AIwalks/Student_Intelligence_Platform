@@ -1,0 +1,6 @@
+CB_ID,TriggerType,KPI,Severity,TriggerLow,TriggerHigh
+1,trigger_attendancepercentage,AttendancePercentage,2,0,60
+2,trigger_hwsbehind,HWsBehind,3,0,7
+3,trigger_lastlogindays,LastLoginDays,3,0,7
+4,trigger_avghwscore,AvgHWScore,3,0,60
+5,trigger_past10dayslogon,Past10DaysLogon,3,0,7

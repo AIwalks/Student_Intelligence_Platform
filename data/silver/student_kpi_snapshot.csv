@@ -1,0 +1,51 @@
+student_id,lifecycle_stage,active_status,attendance_pct,avg_hw_score,hws_behind,last_login_days,past10_logons,submission_rate_pct,engagement_score,risk_level,payment_balance,snapshot_date
+1001,struggling,Active,45.2,71.1,8,4,3,30.0,36.1,high,1232,2026-06-03
+1002,onboarding,At Risk,85.5,58.0,0,18,3,40.0,55.2,medium,1960,2026-06-03
+1003,active,Active,88.4,86.5,4,27,1,60.0,56.4,medium,600,2026-06-03
+1004,struggling,At Risk,91.3,93.3,1,7,0,70.0,57.5,medium,747,2026-06-03
+1005,active,Inactive,76.5,58.6,1,22,10,25.0,68.1,medium,552,2026-06-03
+1006,struggling,Active,44.0,95.7,4,10,0,50.0,32.6,high,1022,2026-06-03
+1007,active,At Risk,55.8,79.2,8,23,2,60.0,46.3,high,283,2026-06-03
+1008,struggling,Active,75.8,69.2,6,5,2,70.0,57.3,medium,1988,2026-06-03
+1009,onboarding,Inactive,40.2,86.1,7,13,1,80.0,43.1,high,1039,2026-06-03
+1010,completed,At Risk,95.1,79.9,8,5,5,15.0,57.5,medium,1799,2026-06-03
+1011,active,Active,89.0,98.9,7,2,9,20.0,68.6,medium,973,2026-06-03
+1012,struggling,Completed,82.8,69.9,3,23,8,55.0,73.6,low,1059,2026-06-03
+1013,onboarding,At Risk,53.8,61.0,8,0,1,100.0,54.5,medium,138,2026-06-03
+1014,onboarding,Active,47.9,96.8,8,15,4,75.0,53.7,medium,968,2026-06-03
+1015,completed,Active,68.0,86.5,6,11,10,100.0,87.2,low,824,2026-06-03
+1016,struggling,At Risk,51.0,73.1,6,14,3,10.0,32.4,high,1764,2026-06-03
+1017,active,Active,52.8,70.1,7,13,3,60.0,48.1,high,799,2026-06-03
+1018,near_completion,Inactive,51.4,60.9,2,22,8,85.0,70.1,low,642,2026-06-03
+1019,onboarding,Completed,44.1,53.4,2,16,0,60.0,35.6,high,1823,2026-06-03
+1020,onboarding,Active,59.0,63.0,8,18,6,50.0,56.6,medium,810,2026-06-03
+1021,completed,Completed,44.4,60.7,1,14,1,55.0,37.3,high,1800,2026-06-03
+1022,struggling,Inactive,40.5,90.9,8,17,7,15.0,41.7,high,275,2026-06-03
+1023,near_completion,Active,52.2,81.7,5,19,4,75.0,55.4,medium,1859,2026-06-03
+1024,near_completion,Completed,49.7,72.1,4,10,0,85.0,45.4,high,154,2026-06-03
+1025,near_completion,Active,42.5,68.2,2,4,9,5.0,45.5,high,430,2026-06-03
+1026,struggling,Inactive,98.6,90.5,2,4,9,0.0,66.4,medium,1893,2026-06-03
+1027,active,At Risk,92.3,92.9,6,22,2,70.0,63.9,medium,1680,2026-06-03
+1028,onboarding,Active,61.1,75.5,4,8,6,85.0,67.9,medium,56,2026-06-03
+1029,struggling,At Risk,83.7,65.7,5,19,0,80.0,57.5,medium,1842,2026-06-03
+1030,near_completion,Active,61.9,53.5,3,29,0,50.0,39.8,high,1358,2026-06-03
+1031,onboarding,Inactive,47.6,71.0,8,22,5,25.0,41.5,high,616,2026-06-03
+1032,onboarding,Active,67.9,72.1,5,13,4,75.0,61.7,medium,1965,2026-06-03
+1033,near_completion,Inactive,53.5,60.0,4,30,1,35.0,34.9,high,1251,2026-06-03
+1034,near_completion,Completed,79.4,50.3,2,12,6,15.0,54.3,medium,448,2026-06-03
+1035,onboarding,Completed,48.0,73.2,7,29,8,85.0,68.7,medium,1945,2026-06-03
+1036,completed,Completed,55.6,62.4,7,27,2,80.0,52.2,medium,489,2026-06-03
+1037,onboarding,Active,44.8,57.5,8,10,3,20.0,32.9,high,131,2026-06-03
+1038,active,Inactive,94.3,79.2,6,6,6,90.0,82.7,low,12,2026-06-03
+1039,active,Completed,69.3,63.6,3,23,8,60.0,69.7,medium,1390,2026-06-03
+1040,completed,Completed,45.0,71.4,0,0,9,25.0,52.5,medium,776,2026-06-03
+1041,struggling,Completed,85.1,91.6,4,28,5,10.0,52.0,medium,1534,2026-06-03
+1042,onboarding,At Risk,52.0,51.0,3,24,10,20.0,56.8,medium,234,2026-06-03
+1043,active,Inactive,97.9,55.4,2,19,2,45.0,58.7,medium,1859,2026-06-03
+1044,onboarding,At Risk,46.1,88.6,3,26,9,95.0,73.9,low,1630,2026-06-03
+1045,completed,Completed,91.0,91.1,0,20,1,55.0,55.9,medium,1697,2026-06-03
+1046,near_completion,Completed,86.5,73.2,8,20,8,90.0,85.6,low,1744,2026-06-03
+1047,completed,Inactive,60.2,74.7,6,14,3,75.0,55.6,medium,1633,2026-06-03
+1048,completed,Inactive,54.5,70.3,1,16,8,35.0,56.3,medium,1322,2026-06-03
+1049,completed,Active,58.4,79.1,3,12,4,80.0,59.4,medium,1527,2026-06-03
+1050,active,Completed,58.9,87.1,3,7,4,25.0,43.1,high,1512,2026-06-03
